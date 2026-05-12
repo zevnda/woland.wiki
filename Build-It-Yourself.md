@@ -22,7 +22,7 @@ pnpm install
 pnpm tauri android dev
 ```
 
-# 4. Build Release (APK)
+### 4. Build Release (APK)
 
 ```bash
 pnpm tauri android build --apk --target aarch64
