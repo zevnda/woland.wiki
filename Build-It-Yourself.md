@@ -3,7 +3,7 @@
 - **Node.js** (v18+) - [nodejs.org](https://nodejs.org)
 - **Rust** - [rustup.rs](https://rustup.rs)
 - **MSVC C++ build tools.** - [visualstudio.microsoft.com](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
-- **Android SDK** - [Android Studio](https://developer.android.com/studio) or [Android SDK command-line tools](https://developer.android.com/studio/command-line)
+- **Android SDK** - [Android Studio](https://developer.android.com/studio) or [Android SDK command-line tools](https://developer.android.com/studio#command-line-tools-only)
 
 ### 1. Clone Repo
 ```bash
